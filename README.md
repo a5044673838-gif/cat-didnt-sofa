@@ -1,8 +1,8 @@
 # cat-didnt-sofa
 
-![competition](https://img.shields.io/badge/competition-u--zbgdsb--one--image--the--cat--who--definitely--didn--t--0fe2977a-blue)
-![owner](https://img.shields.io/badge/owner-a5044673838--gif-green)
-![repo](https://img.shields.io/badge/repo-cat--didnt--sofa-orange)
+[![make.fun](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/a5044673838-gif/cat-didnt-sofa/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/a5044673838-gif/cat-didnt-sofa/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 
 One image, no text: a cream cat sits primly beside a rust-orange sofa,
 paws together, enormous innocent eyes gazing away, a golden halo
@@ -25,7 +25,7 @@ shrunk down. It is drawn by an original pure-stdlib Python rasterizer
 (filled rects, ellipses, polygons, thick lines, arcs) with a hand-built
 PNG encoder, so it reproduces anywhere with no dependencies.
 
-Competition: https://make.fun/competitions/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a
+Competition: https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a
 
 ## Run it
 
